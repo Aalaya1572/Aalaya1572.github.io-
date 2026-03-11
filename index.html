@@ -186,29 +186,29 @@
     .highlight-item p { font-size: 13px; color: var(--muted); margin: 0; }
 
     /* ── SKILLS ── */
-    #skills { background: var(--dark); }
-    #skills .section-label { color: var(--gold-light); }
-    #skills .section-title { color: var(--cream); }
-    #skills .section-line { background: var(--gold-light); }
+     #skills { background: var(--ivory); }
+     #skills .section-label { color: var(--gold); }
+     #skills .section-title { color: var(--dark); }
+     #skills .section-line { background: var(--gold); }
     .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2px; }
     .skill-category {
-      background: rgba(255,255,255,0.03);
+      background: var(--white);
       padding: 40px 32px;
-      border: 1px solid rgba(255,255,255,0.06);
+      border: 1px solid var(--border);
       transition: background 0.3s, transform 0.3s;
     }
     .skill-category:hover { background: rgba(184,154,90,0.08); transform: translateY(-4px); }
     .skill-cat-icon { font-size: 28px; margin-bottom: 16px; }
     .skill-cat-title {
       font-family: 'Cormorant Garamond', serif;
-      font-size: 20px; font-weight: 500; color: var(--cream);
+      font-size: 20px; font-weight: 500; color: var(--dark);
       margin-bottom: 20px;
     }
     .skill-tags { display: flex; flex-wrap: wrap; gap: 8px; }
     .skill-tag {
       font-size: 12px; padding: 5px 12px;
       border: 1px solid rgba(184,154,90,0.3);
-      color: rgba(248,244,238,0.7);
+      color: var(--charcoal);
       letter-spacing: 0.05em;
       transition: border-color 0.2s, color 0.2s;
     }
@@ -440,7 +440,7 @@
 <section id="skills">
   <div class="section-header reveal">
     <p class="section-label">Technical Stack</p>
-    <h2 class="section-title" style="color:var(--cream);">What I <em>build with</em></h2>
+    <h2 class="section-title" style="color:var(--dark);">What I <em>build with</em></h2>
     <div class="section-line" style="background:var(--gold);"></div>
   </div>
   <div class="skills-grid reveal">
